@@ -1,0 +1,71 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Hero */
+section.bg-light {
+  background: linear-gradient(to right, #e3f2fd, #f8f9fa);
+}
+
+/* Títulos */
+h1, h2, h5 {
+  font-weight: 600;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Carrusel */
+.carousel img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 20px;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Tarjetas */
+.card {
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulario */
+form .form-control {
+  border-radius: 10px;
+  box-shadow: none;
+  border-color: #ced4da;
+}
+
+form .form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  font-size: 0.9rem;
+}
